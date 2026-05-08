@@ -13,8 +13,6 @@ echo "Running client with Java version:"
 java -version
 
 # Build the classpath - client needs the stubs and interface classes
-find libs/ -maxdepth 1 -name "*.jar" |paste -sd :
-exit
 YOKO_JARS="$(find lib/ -maxdepth 1 -name "*.jar" |paste -sd :)"
 CLASSPATH="build/classes/java/main:$YOKO_JARS"
 
